@@ -1,0 +1,23 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "description": "Welcome to my QA Portfolio.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markaw09/QA-Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/markaw09/QA-Portfolio/issues"
+  },
+  "homepage": "https://github.com/markaw09/QA-Portfolio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
